@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego con js</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h1>Juguemos "Gato" al estilo Tortugas Ninja</h1>
+    
+    <div id="seleccion-personajes">
+        <h3>Selecciona tu Tortuga:</h3>
+        <div class="jugador">
+            <label>Jugador 1:</label>
+            <select id="jugador1">
+                <option value="Leonardo">Leonardo</option>
+                <option value="Michelangelo">Michelangelo</option>
+                <option value="Donatello">Donatello</option>
+                <option value="Raphael">Raphael</option>
+            </select>
+            <img id="img1" src="img/default.png" alt="Jugador 1">
+        </div>
+
+        <div class="jugador">
+            <label>Jugador 2:</label>
+            <select id="jugador2">
+                <option value="Raphael">Raphael</option>
+                <option value="Donatello">Donatello</option>
+                <option value="Michelangelo">Michelangelo</option>
+                <option value="Leonardo">Leonardo</option>
+            </select>
+            <img id="img2" src="img/default.png" alt="Jugador 2">
+        </div>
+
+        <div class="contenedor-botones">
+            <button onclick="iniciarJuego()">Iniciar Juego</button>
+            <button onclick="reiniciarJuego()">Reiniciar</button>
+            <button onclick="cambiarFondo()">Cambiar Fondo</button>
+        </div>
+    </div>
+
+    <div id="tablero">
+        <div class="fila">
+            <button class="casilla" id="0"></button>
+            <button class="casilla" id="1"></button>
+            <button class="casilla" id="2"></button>
+        </div>
+        <div class="fila">
+            <button class="casilla" id="3"></button>
+            <button class="casilla" id="4"></button>
+            <button class="casilla" id="5"></button>
+        </div>
+        <div class="fila">
+            <button class="casilla" id="6"></button>
+            <button class="casilla" id="7"></button>
+            <button class="casilla" id="8"></button>
+        </div>
+    </div>
+
+    <footer>
+        <p>Desarrollado por: <strong>Alejandro Daniel Flores Batres</strong></p>
+        <p>TSU en desarrollo de software multiplataforma</p>
+        <p>&copy; 2025 - Universidad Tecnológica de Jalisco</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
